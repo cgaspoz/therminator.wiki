@@ -7,7 +7,7 @@
 |----|--------------|-----|--------|
 |  2 | SDA I2C | --- |  |
 |  3 | SCL I2C | --- |  |
-|  4 | Water meter | IN  | XLR |
+|  4 | Water meter | IN  | SP29.19|
 |  5 | Pump on LED | IN  | 8c.4 |
 |  6 | Fun LED | IN  | 8c.5 |
 |  7 |  | OUT |  |
