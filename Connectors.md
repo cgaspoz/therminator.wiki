@@ -50,12 +50,30 @@ Weipu SP29 26 pins
 |25|   |   |
 |26|---|---|
 
+# Modbus
+
+XLR F 3 pins
+
+|Pin| Usage    | Wiring |
+|---|----------|--------|
+| 1 | Modbus A | Brown  |
+| 2 | Modbus B | White  |
+| 3 | Ground   | Shield |
+
+# Jacuzzi temperature
+
+XLR M 3 pins
+
+|Pin| Usage    | Pinout |
+|---|----------|--------|
+| 1 | Sensor   | 5      |
+| 2 | Sensor   | 6      |
+| 3 | N/A      | N/A    |
+
+SP13 4 Pellets
+
 XLR M Serial
 
 XLR M Sonde jacuzzi
 
 XLR M Cover
-
-XLR F Modbus
-
-SP13 4 Pellets
