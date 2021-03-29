@@ -2,24 +2,24 @@
 
 |PIN | Usage            |SEC |
 |----|------------------|----|
-|    | **Temperature**  |    |
-|  1 | Temp boiler 1    | -- |
-|  2 | Temp boiler 1    | -- |
-|  3 | Temp boiler 2    | -- |
-|  4 | Temp boiler 2    | -- |
-|  5 | Temp jacuzzi     | -- |
-|  6 | Temp jacuzzi     | -- |
-|  7 | Temp secondary 1 | -- |
-|  8 | Temp secondary 1 | -- |
-|  9 | Temp secondary 2 | -- |
-| 10 | Temp secondary 2 | -- |
+| -- | **Probes**       | -- |
+|  1 | Probe pump       | 15 |
+|  2 | Probe pump       | 16 |
+|  3 | Probe boiler     | 17 |
+|  4 | Probe boiler     | 18 |
+|  5 | Probe jacuzzi    | 19 |
+|  6 | Probe jacuzzi    | 20 |
+|  7 | Probe freeze     | 21 |
+|  8 | Probe freeze     | 22 |
+|  9 | Probe swim       | 23 |
+| 10 | Probe swim       | 24 |
 | -- | **Thermostats**  | -- |
-| 11 |  | -- |
-| 12 |  | -- |
-| 13 |  | -- |
-| 14 |  | -- |
-| 15 |  | -- |
-|    | **LEDs**         |    |
+| 11 | Jacuzzi          | -- |
+| 12 | Pump             | -- |
+| 13 | Swim             | -- |
+| 14 | Boiler           | -- |
+| 15 | Freeze           | -- |
+| -- | **LEDs**         | -- |
 | 16 | Mode Auto        | -- |
 | 17 | Start ON         | -- |
 | 18 | Swim ON          | -- |
@@ -30,13 +30,13 @@
 | 23 | Fun OFF          | -- |
 | 24 | Mode Auto ON     | -- |
 | 25 | Heat             | -- |
-| 26 |                  | -- |
-| 27 |                  | -- |
-| 28 |                  | -- |
+| 26 | Swim             | -- |
+| 27 | 38°C             | -- |
+| 28 | Mode Auto OFF    | -- |
 | 29 | Pellet Low       | -- |
 | 30 | Filter Low       | -- |
-| 31 |                  | -- |
-| 32 |                  | -- |
+| 31 | Over heat        | -- |
+| 32 | Freeze           | -- |
 | 33 | Boiler Alarm     | -- |
 | -- | **Switches**     | -- |
 | 34 | Mode Man         | -- |
