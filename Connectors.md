@@ -23,31 +23,31 @@ Weipu SP29 26 pins
 
 |Pin|Command        |Terminal|
 |---|---------------|--------|
-| 1|   |   |
-| 2|   |   |
-| 3|   |   |
-| 4|   |   |
-| 5|   |   |
-| 6|   |   |
+| 1| External Start  |   |
+| 2| External Start  |   |
+| 3| Boiler Low  |   |
+| 4| Boiler Low  |   |
+| 5| Boiler High  |   |
+| 6| Boiler High  |   |
 | 7|   |   |
 | 8|   |   |
 | 9|   |   |
 |10|   |   |
-|11|   |   |
-|12|   |   |
+|11| Water OUT  |   |
+|12| Water IN 3.3V  |   |
 |13|   |   |
 |14|   |   |
-|15|   |   |
-|16|   |   |
-|17|   |   |
-|18|   |   |
-|19|   |   |
-|20|   |   |
-|21|   |   |
-|22|   |   |
-|23|   |   |
-|24|   |   |
-|25|   |   |
+|15| Probe pump  |  1 |
+|16| Probe pump  |  2 |
+|17| Probe boiler  |  3 |
+|18| Probe boiler  |  4 |
+|19| Probe jacuzzi  |  5 |
+|20| Probe jacuzzi  |  6 |
+|21| Probe freeze  |  7 |
+|22| Probe freeze  |  8 |
+|23| Probe swim  |  9 |
+|24| Probe swim  | 10 |
+|25| Ground  | -- |
 |26|---|---|
 
 # Modbus
