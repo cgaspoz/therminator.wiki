@@ -99,10 +99,10 @@
 
 |#|Command       |Pinout|
 |-|--------------|------|
-|1|Stop          |36    |
+|1|Start         |36    |
 |2|Swim ON       |--    |
 |3|Swim OFF      |--    |
-|4|Pump ON LED   |37    |
+|4|Stop          |38    |
 |5|Pump Start    |39    |
 |6|Pump Stop     |40    |
 |7|Fun Start     |41    |
