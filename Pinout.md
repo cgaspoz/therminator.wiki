@@ -94,3 +94,16 @@
 |6|Heat LED      |25    | 13 |
 |7|Alarm LED     |33    | 19 |
 |8|Stop button   |38    | 26 |
+
+# 8 channels relays module (8r)
+
+|#|Command       |Pinout|
+|-|--------------|------|
+|1|Stop          |36    |
+|2|Swim ON       |--    |
+|3|Swim OFF      |--    |
+|4|Pump ON LED   |37    |
+|5|Pump Start    |39    |
+|6|Pump Stop     |40    |
+|7|Fun Start     |41    |
+|8|Fun Stop      |42    |
